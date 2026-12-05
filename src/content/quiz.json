@@ -1,0 +1,122 @@
+[
+  {
+    "q": { "ar": "لماذا يحبس الغلاف الزجاجي الضوء داخل القلب؟", "en": "Why does the cladding keep light inside the core?" },
+    "options": [
+      { "ar": "لأنه ملوّن", "en": "Because it is colored" },
+      { "ar": "لأن معامل انكساره أقل من القلب فيحدث انعكاس كلي داخلي", "en": "Its refractive index is lower than the core, causing total internal reflection" },
+      { "ar": "لأنه يمتص الضوء", "en": "Because it absorbs light" },
+      { "ar": "لأنه يزيد وزن الليفة", "en": "Because it adds weight to the fiber" }
+    ],
+    "answer": 1,
+    "explain": { "ar": "عندما يسقط الضوء على الغلاف بزاوية أكبر من الزاوية الحرجة يرتد كليًا إلى القلب.", "en": "When light hits the cladding at more than the critical angle it is fully reflected back into the core." },
+    "sources": ["itu-g652"]
+  },
+  {
+    "q": { "ar": "ما الفرق بين الليفة والكابل؟", "en": "What is the difference between a fiber and a cable?" },
+    "options": [
+      { "ar": "الكابل ليفة واحدة فقط", "en": "A cable is just one fiber" },
+      { "ar": "الليفة خيط زجاجي واحد، والكابل يضم ألياف كثيرة وطبقات حماية", "en": "A fiber is one glass strand; a cable holds many fibers plus protective layers" },
+      { "ar": "لا فرق بينهما", "en": "There is no difference" },
+      { "ar": "الليفة أكبر من الكابل", "en": "A fiber is larger than a cable" }
+    ],
+    "answer": 1,
+    "explain": { "ar": "الكابل يحمي الألياف ويقويها لتتحمل التركيب والبيئة.", "en": "The cable protects and strengthens the fibers for installation and the environment." },
+    "sources": ["hengtong-report"]
+  },
+  {
+    "q": { "ar": "ما وظيفة خيوط الأراميد والعنصر المركزي FRP؟", "en": "What do aramid yarn and the FRP central member do?" },
+    "options": [
+      { "ar": "إضاءة الكابل", "en": "Light the cable" },
+      { "ar": "تلوين الألياف", "en": "Color the fibers" },
+      { "ar": "مقاومة الشد وتقوية الكابل", "en": "Resist tension and strengthen the cable" },
+      { "ar": "منع الماء فقط", "en": "Only block water" }
+    ],
+    "answer": 2,
+    "explain": { "ar": "تتحمل قوة السحب فلا تتأذى الألياف الزجاجية.", "en": "They carry the pulling force so the glass fibers are not stressed." },
+    "sources": ["hengtong-report"]
+  },
+  {
+    "q": { "ar": "لماذا توجد مادة منع المياه في الكابل؟", "en": "Why is there a water-blocking material in the cable?" },
+    "options": [
+      { "ar": "لتزيين الكابل", "en": "To decorate the cable" },
+      { "ar": "لتمنع انتشار الماء على طول الكابل إذا تضرر الغلاف", "en": "To stop water travelling along the cable if the sheath is damaged" },
+      { "ar": "لتسخين الألياف", "en": "To heat the fibers" },
+      { "ar": "لزيادة الفقد", "en": "To increase loss" }
+    ],
+    "answer": 1,
+    "explain": { "ar": "الماء يضر الزجاج والطلاء مع الوقت.", "en": "Water damages the glass and coating over time." },
+    "sources": ["hengtong-report"]
+  },
+  {
+    "q": { "ar": "عند أي طول موجي يكون الفقد في تقرير الزيارة أقل؟", "en": "At which wavelength is the loss lower in the visit report?" },
+    "options": [
+      { "ar": "1310 نانومتر (0.35 dB/km)", "en": "1310 nm (0.35 dB/km)" },
+      { "ar": "1550 نانومتر (0.22 dB/km)", "en": "1550 nm (0.22 dB/km)" },
+      { "ar": "هما متساويان", "en": "They are equal" },
+      { "ar": "لا يعتمد على الطول الموجي", "en": "It does not depend on wavelength" }
+    ],
+    "answer": 1,
+    "explain": { "ar": "قيمة التوهين عند 1550 نانومتر أقل منها عند 1310 نانومتر.", "en": "Attenuation at 1550 nm is lower than at 1310 nm." },
+    "sources": ["hengtong-report"]
+  },
+  {
+    "q": { "ar": "كم الفقد في 10 كم ليفة عند 1310 نانومتر بمعامل 0.35 dB/km؟", "en": "What is the loss of 10 km of fiber at 1310 nm with 0.35 dB/km?" },
+    "options": [
+      { "ar": "0.35 dB", "en": "0.35 dB" },
+      { "ar": "35 dB", "en": "35 dB" },
+      { "ar": "3.5 dB", "en": "3.5 dB" },
+      { "ar": "350 dB", "en": "350 dB" }
+    ],
+    "answer": 2,
+    "explain": { "ar": "الفقد = الطول × المعامل = 10 × 0.35 = 3.5 dB.", "en": "Loss = length × coefficient = 10 × 0.35 = 3.5 dB." },
+    "sources": ["hengtong-report"]
+  },
+  {
+    "q": { "ar": "ما الفرق بين dB وdBm؟", "en": "What is the difference between dB and dBm?" },
+    "options": [
+      { "ar": "dB نسبة بين قدرتين، وdBm قدرة مطلقة مقارنة بـ 1 ملّي واط", "en": "dB is a ratio of two powers; dBm is absolute power relative to 1 mW" },
+      { "ar": "لا فرق", "en": "No difference" },
+      { "ar": "dB للكهرباء فقط", "en": "dB is for electricity only" },
+      { "ar": "dBm وحدة طول", "en": "dBm is a unit of length" }
+    ],
+    "answer": 0,
+    "explain": { "ar": "نطرح الفقد بالـ dB من القدرة بالـ dBm لنحصل على القدرة المستقبَلة.", "en": "We subtract loss in dB from power in dBm to get the received power." },
+    "sources": ["general-knowledge"]
+  },
+  {
+    "q": { "ar": "أي كابل كله عازل بلا معادن ويحمل نفسه بين الأعمدة؟", "en": "Which cable is all-dielectric (no metal) and self-supporting between poles?" },
+    "options": [
+      { "ar": "ABF", "en": "ABF" },
+      { "ar": "كابل مجرى", "en": "Duct cable" },
+      { "ar": "كابل مدفون مدرَّع", "en": "Armored underground cable" },
+      { "ar": "ADSS", "en": "ADSS" }
+    ],
+    "answer": 3,
+    "explain": { "ar": "ADSS اختصار All-Dielectric Self-Supporting.", "en": "ADSS stands for All-Dielectric Self-Supporting." },
+    "sources": ["general-knowledge"]
+  },
+  {
+    "q": { "ar": "لماذا نحتاج معيار ألوان TIA-598؟", "en": "Why do we need the TIA-598 color standard?" },
+    "options": [
+      { "ar": "لتجميل الكابل", "en": "To make the cable pretty" },
+      { "ar": "لزيادة سرعة الإنترنت", "en": "To raise internet speed" },
+      { "ar": "لتقليل الفقد", "en": "To reduce loss" },
+      { "ar": "ليعرف الفني كل ليفة وكل أنبوبة بنفس الترتيب في أي مكان", "en": "So technicians can identify every fiber and tube the same way anywhere" }
+    ],
+    "answer": 3,
+    "explain": { "ar": "اللون يحدد رقم الليفة والأنبوبة عند اللحام والصيانة.", "en": "Color identifies the fiber and tube number when splicing and maintaining." },
+    "sources": ["tia-598"]
+  },
+  {
+    "q": { "ar": "ماذا يحدث لو دخل الضوء بزاوية أكبر من زاوية القبول؟", "en": "What happens if light enters at more than the acceptance angle?" },
+    "options": [
+      { "ar": "يتسرب جزء منه إلى الغلاف بدل أن ينعكس كليًا", "en": "Part of it leaks into the cladding instead of reflecting totally" },
+      { "ar": "يصبح أقوى", "en": "It becomes stronger" },
+      { "ar": "لا يتغير شيء", "en": "Nothing changes" },
+      { "ar": "يتحول إلى لون مرئي", "en": "It turns into a visible color" }
+    ],
+    "answer": 0,
+    "explain": { "ar": "زاوية السقوط على الغلاف تصبح أقل من الزاوية الحرجة فلا يحدث انعكاس كلي.", "en": "The angle of incidence on the cladding falls below the critical angle, so there is no total reflection." },
+    "sources": ["itu-g652"]
+  }
+]

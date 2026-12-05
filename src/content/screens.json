@@ -1,0 +1,164 @@
+{
+  "calculator": {
+    "ar": {
+      "title": "حاسبة فقد الإشارة وميزانية القدرة",
+      "intro": "اضبط الشبكة لترى كم يضيع من الضوء وهل ما يصل إلى المستقبل كافٍ.",
+      "length": "طول الليفة (كم)",
+      "wavelength": "الطول الموجي (نانومتر)",
+      "splices": "عدد الوصلات الملحومة (Splices)",
+      "connectors": "عدد الموصلات (Connectors)",
+      "splitter": "نسبة المقسّم (Splitter)",
+      "none": "بدون مقسّم",
+      "tx": "قدرة الإرسال (dBm)",
+      "rx": "حساسية المستقبل (dBm)",
+      "spliceLoss": "فقد الوصلة الواحدة (dB)",
+      "connLoss": "فقد الموصل الواحد (dB)",
+      "illustrative": "قيمة افتراضية توضيحية، راجع ورقة بيانات المصنع.",
+      "attenNote": "معامل التوهين من تقرير الزيارة:",
+      "fiber": "فقد الليفة",
+      "spl": "فقد الوصلات",
+      "con": "فقد الموصلات",
+      "sp": "فقد المقسّم",
+      "total": "الفقد الكلي",
+      "received": "القدرة المستقبَلة (dBm)",
+      "margin": "الهامش (Margin)",
+      "works": "الوصلة تعمل",
+      "fails": "الوصلة لا تعمل: الهامش سالب",
+      "invalid": "أدخل أرقامًا صحيحة غير سالبة.",
+      "formula": "الفقد الكلي = طول × معامل التوهين + الوصلات + الموصلات + المقسّم. القدرة المستقبَلة = قدرة الإرسال − الفقد الكلي. الهامش = القدرة المستقبَلة − الحساسية."
+    },
+    "en": {
+      "title": "Signal loss & power budget calculator",
+      "intro": "Set up the link to see how much light is lost and whether enough reaches the receiver.",
+      "length": "Fiber length (km)",
+      "wavelength": "Wavelength (nm)",
+      "splices": "Fusion splices",
+      "connectors": "Connectors",
+      "splitter": "Splitter ratio",
+      "none": "No splitter",
+      "tx": "Transmit power (dBm)",
+      "rx": "Receiver sensitivity (dBm)",
+      "spliceLoss": "Loss per splice (dB)",
+      "connLoss": "Loss per connector (dB)",
+      "illustrative": "Illustrative default value; check the manufacturer datasheet.",
+      "attenNote": "Attenuation from the visit report:",
+      "fiber": "Fiber loss",
+      "spl": "Splice loss",
+      "con": "Connector loss",
+      "sp": "Splitter loss",
+      "total": "Total loss",
+      "received": "Received power (dBm)",
+      "margin": "Margin",
+      "works": "The link works",
+      "fails": "The link does not work: negative margin",
+      "invalid": "Enter valid non-negative numbers.",
+      "formula": "Total loss = length × attenuation + splices + connectors + splitter. Received power = transmit power − total loss. Margin = received power − sensitivity."
+    }
+  },
+  "colors": {
+    "ar": {
+      "title": "مُعرّف ألوان الألياف (TIA-598)",
+      "intro": "أدخل رقم الليفة من 1 إلى 144 لتعرف لون أنبوبتها ولون الليفة.",
+      "number": "رقم الليفة",
+      "tube": "الأنبوبة",
+      "tubeColor": "لون الأنبوبة",
+      "fiberColor": "لون الليفة داخل الأنبوبة",
+      "position": "الليفة {f} في الأنبوبة {t}",
+      "rule": "12 لونًا قياسيًا تتكرر في كل أنبوبة، وتتكرر نفس الألوان لتمييز الأنابيب.",
+      "table": "جدول الألوان الاثني عشر",
+      "verify": "ترتيب الألوان يجب مراجعته مع الجدول الرسمي لمعيار TIA-598 قبل الاعتماد النهائي.",
+      "invalid": "أدخل رقمًا صحيحًا من 1 إلى 144."
+    },
+    "en": {
+      "title": "Fiber color locator (TIA-598)",
+      "intro": "Enter a fiber number from 1 to 144 to see its tube color and fiber color.",
+      "number": "Fiber number",
+      "tube": "Tube",
+      "tubeColor": "Tube color",
+      "fiberColor": "Fiber color inside the tube",
+      "position": "Fiber {f} in tube {t}",
+      "rule": "12 standard colors repeat in every tube, and the same colors identify the tubes.",
+      "table": "The twelve colors",
+      "verify": "The color order must be checked against the official TIA-598 table before final approval.",
+      "invalid": "Enter a whole number from 1 to 144."
+    }
+  },
+  "cables": {
+    "ar": {
+      "title": "الكابلات والتصنيع",
+      "gallery": "عائلات الكابلات",
+      "use": "الاستخدام",
+      "diff": "أبرز الفروق",
+      "src": "المصدر",
+      "draft": "نص مبدئي: تراجعه مي مع شرح مهندسي المصنع قبل التسليم.",
+      "process": "خطوات التصنيع كما في زيارة المصنع"
+    },
+    "en": {
+      "title": "Cables & manufacturing",
+      "gallery": "Cable families",
+      "use": "Use",
+      "diff": "Key difference",
+      "src": "Source",
+      "draft": "Draft text: Mai reviews it with the factory engineers' explanation before delivery.",
+      "process": "Manufacturing steps as seen on the factory visit"
+    }
+  },
+  "quiz": {
+    "ar": {
+      "title": "اختبر نفسك",
+      "question": "السؤال",
+      "of": "من",
+      "check": "تحقق",
+      "next": "التالي",
+      "finish": "عرض النتيجة",
+      "correct": "إجابة صحيحة",
+      "wrong": "إجابة خاطئة",
+      "score": "نتيجتك",
+      "retry": "أعد الاختبار",
+      "nosave": "لا يتم حفظ أي بيانات.",
+      "great": "ممتاز",
+      "ok": "جيد، راجع الأسئلة التي أخطأت فيها",
+      "low": "حاول مرة أخرى بعد مراجعة المجسم"
+    },
+    "en": {
+      "title": "Test yourself",
+      "question": "Question",
+      "of": "of",
+      "check": "Check",
+      "next": "Next",
+      "finish": "See result",
+      "correct": "Correct",
+      "wrong": "Not quite",
+      "score": "Your score",
+      "retry": "Try again",
+      "nosave": "No data is saved.",
+      "great": "Excellent",
+      "ok": "Good, review the questions you missed",
+      "low": "Try again after exploring the model"
+    }
+  },
+  "references": {
+    "ar": {
+      "title": "المراجع وحول المشروع",
+      "refs": "المصادر",
+      "illustrative": "القيم التوضيحية في المشروع",
+      "illustrativeNote": "هذه القيم للشرح فقط، ويجب استبدالها بقيم ورقة بيانات المصنع.",
+      "about": "حول المشروع",
+      "aboutText": "OptiCore 3D موقع تعليمي تفاعلي عن الألياف والكابلات الضوئية، مبني على زيارة مصنع Hengtong Egypt في 26 نوفمبر 2026. المحتوى العلمي من تأليف مي، والمرشد التقني يوسف.",
+      "privacy": "لا يجمع الموقع أي بيانات: لا تتبع ولا ملفات تعريف ارتباط. يُحفظ اختيار اللغة والوضع في متصفحك فقط.",
+      "assets": "المجسم ثلاثي الأبعاد مبني برمجيًا بلا أصول خارجية. المكتبات: three.js (MIT) وفك ضغط Draco (Apache-2.0).",
+      "open": "فتح الرابط"
+    },
+    "en": {
+      "title": "References & about",
+      "refs": "Sources",
+      "illustrative": "Illustrative values in this project",
+      "illustrativeNote": "These values are for explanation only and must be replaced with the manufacturer datasheet.",
+      "about": "About",
+      "aboutText": "OptiCore 3D is an interactive educational site about optical fiber and cable, based on the Hengtong Egypt factory visit on 26 Nov 2026. Scientific content by Mai; technical mentor Youssef.",
+      "privacy": "The site collects no data: no tracking and no cookies. Your language and theme choice stay in your browser only.",
+      "assets": "The 3D model is built in code with no external assets. Libraries: three.js (MIT) and the Draco decoder (Apache-2.0).",
+      "open": "Open link"
+    }
+  }
+}

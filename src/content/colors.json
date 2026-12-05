@@ -1,0 +1,14 @@
+[
+  { "id": 1, "hex": "#0072CE", "ar": "أزرق", "en": "Blue" },
+  { "id": 2, "hex": "#F58220", "ar": "برتقالي", "en": "Orange" },
+  { "id": 3, "hex": "#2E9B4A", "ar": "أخضر", "en": "Green" },
+  { "id": 4, "hex": "#7B4A25", "ar": "بني", "en": "Brown" },
+  { "id": 5, "hex": "#7A8691", "ar": "رمادي", "en": "Slate" },
+  { "id": 6, "hex": "#F4F4F0", "ar": "أبيض", "en": "White" },
+  { "id": 7, "hex": "#D32F2F", "ar": "أحمر", "en": "Red" },
+  { "id": 8, "hex": "#1C1C1C", "ar": "أسود", "en": "Black" },
+  { "id": 9, "hex": "#F2D12B", "ar": "أصفر", "en": "Yellow" },
+  { "id": 10, "hex": "#7E4FA3", "ar": "بنفسجي", "en": "Violet" },
+  { "id": 11, "hex": "#F29CB7", "ar": "وردي", "en": "Rose" },
+  { "id": 12, "hex": "#2CC4D9", "ar": "تركوازي", "en": "Aqua" }
+]

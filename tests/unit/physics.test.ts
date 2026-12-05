@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { acceptanceAngle, criticalAngle, numericalAperture, refract, traceRay } from '../../src/physics/snell';
+import { acceptanceAngle, criticalAngle, entryToAxisAngle, numericalAperture, refract, traceRay } from '../../src/physics/snell';
 import { powerBudget, type BudgetInput } from '../../src/physics/powerBudget';
 import { ATTENUATION_DB_PER_KM, BUDGET_DEFAULTS, LIGHT_DEMO } from '../../src/config/dimensions';
 
@@ -91,5 +91,17 @@ describe('powerBudget', () => {
   it('rejects invalid input', () => {
     expect(() => powerBudget({ ...base, lengthKm: -1 })).toThrow();
     expect(() => powerBudget({ ...base, lengthKm: NaN })).toThrow();
+  });
+});
+
+describe('entry angle from air', () => {
+  it('bends toward the axis', () => {
+    expect(entryToAxisAngle(10, n1, 1)).toBeLessThan(10);
+    expect(entryToAxisAngle(0, n1, 1)).toBe(0);
+  });
+  it('acceptance angle is exactly where guiding stops', () => {
+    const acc = acceptanceAngle(n1, n2);
+    expect(traceRay(entryToAxisAngle(acc - 0.05, n1), n1, n2, 50).guided).toBe(true);
+    expect(traceRay(entryToAxisAngle(acc + 0.05, n1), n1, n2, 50).guided).toBe(false);
   });
 });

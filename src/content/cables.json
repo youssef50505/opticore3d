@@ -1,0 +1,55 @@
+{
+  "families": [
+    {
+      "id": "duct",
+      "name": { "ar": "كابل مجرى", "en": "Duct cable" },
+      "use": { "ar": "يُسحب أو يُنفخ داخل مواسير بلاستيكية مدفونة.", "en": "Pulled or blown into buried plastic ducts." },
+      "diff": { "ar": "المجرى يحميه، فلا يحتاج تدريعًا ثقيلًا.", "en": "The duct protects it, so heavy armor is not needed." },
+      "source": "general-knowledge"
+    },
+    {
+      "id": "underground",
+      "name": { "ar": "كابل مدفون", "en": "Underground cable" },
+      "use": { "ar": "يُدفن في التربة مباشرة.", "en": "Buried directly in the soil." },
+      "diff": { "ar": "يحتاج تدريعًا (Armoring) ليتحمل الضغط والقوارض.", "en": "Needs armoring to resist crushing and rodents." },
+      "source": "general-knowledge"
+    },
+    {
+      "id": "aerial",
+      "name": { "ar": "كابل هوائي", "en": "Aerial cable" },
+      "use": { "ar": "يُعلَّق على الأعمدة بين نقطتين.", "en": "Hung from poles between two points." },
+      "diff": { "ar": "يُحمَّل عادةً على سلك دعم معدني (Messenger).", "en": "Usually carried on a metal support wire (messenger)." },
+      "source": "general-knowledge"
+    },
+    {
+      "id": "adss",
+      "name": { "ar": "كابل ADSS", "en": "ADSS cable" },
+      "use": { "ar": "يُعلَّق على الأعمدة، حتى بجوار خطوط الكهرباء.", "en": "Hung on poles, even near power lines." },
+      "diff": { "ar": "كله عازل بلا معادن، ويحمل نفسه بدون سلك دعم.", "en": "All-dielectric with no metal, and self-supporting without a support wire." },
+      "source": "general-knowledge"
+    },
+    {
+      "id": "abf",
+      "name": { "ar": "كابل ABF الصغير", "en": "ABF micro cable" },
+      "use": { "ar": "يُنفخ بالهواء المضغوط داخل أنابيب دقيقة (Micro-duct).", "en": "Blown with compressed air into micro-ducts." },
+      "diff": { "ar": "خفيف وصغير، ويسهل إضافة ألياف جديدة لاحقًا.", "en": "Light and small; new fibers can be added later." },
+      "source": "general-knowledge"
+    },
+    {
+      "id": "ftth-drop",
+      "name": { "ar": "كابل الوصلة المنزلية FTTH", "en": "FTTH drop cable" },
+      "use": { "ar": "يوصل من نقطة التوزيع إلى منزل المشترك.", "en": "Connects the distribution point to the subscriber's home." },
+      "diff": { "ar": "قصير وخفيف وقليل الألياف.", "en": "Short, light and with few fibers." },
+      "source": "general-knowledge"
+    }
+  ],
+  "process": [
+    { "id": "raw", "name": { "ar": "الألياف الخام", "en": "Raw fiber" }, "text": { "ar": "ليفة زجاجية بغلافها وطلائها.", "en": "Glass fiber with its cladding and coating." } },
+    { "id": "coloring", "name": { "ar": "التلوين", "en": "Coloring" }, "text": { "ar": "تُلوَّن كل ليفة للتعريف بها.", "en": "Each fiber is colored so it can be identified." } },
+    { "id": "tubes", "name": { "ar": "الأنابيب", "en": "Buffer tubes" }, "text": { "ar": "توضع مجموعة ألياف داخل أنبوبة PBT.", "en": "A group of fibers is placed inside a PBT tube." } },
+    { "id": "stranding", "name": { "ar": "التجديل", "en": "Stranding" }, "text": { "ar": "تُلف الأنابيب حلزونيًا حول العنصر المركزي.", "en": "The tubes are wound in a helix around the central member." } },
+    { "id": "armoring", "name": { "ar": "التدريع", "en": "Armoring" }, "text": { "ar": "تُضاف طبقات التقوية والحماية.", "en": "Strength and protection layers are added." } },
+    { "id": "sheathing", "name": { "ar": "الغلاف", "en": "Sheathing" }, "text": { "ar": "يُصنع الغلاف الخارجي للكابل.", "en": "The outer jacket of the cable is extruded." } },
+    { "id": "testing", "name": { "ar": "الاختبار", "en": "Testing" }, "text": { "ar": "يُفحص الكابل قبل خروجه من المصنع.", "en": "The cable is tested before it leaves the factory." } }
+  ]
+}

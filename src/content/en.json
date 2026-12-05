@@ -26,5 +26,21 @@
   "explorer.alt": "Interactive 3D model of an optical cable. Every layer can be chosen from the list.",
   "explorer.sources": "Sources",
   "spec.diameter_um": "Diameter",
-  "spec.mfd_um": "Mode field diameter (MFD)"
+  "spec.mfd_um": "Mode field diameter (MFD)",
+  "light.alt": "Side view of a light ray inside the fiber core: it bounces between the walls or escapes depending on the entry angle.",
+  "light.angle": "Entry angle from air",
+  "light.pause": "Pause motion",
+  "light.play": "Play motion",
+  "light.guided": "Light is trapped in the core",
+  "light.guided.why": "The angle of incidence on the cladding is at least the critical angle, so total internal reflection keeps the light in the fiber.",
+  "light.leak": "Light leaks into the cladding",
+  "light.leak.why": "The angle of incidence on the cladding is below the critical angle, so there is no total reflection and the light refracts out of the core. This entry angle is beyond the acceptance angle.",
+  "light.n1": "Core refractive index (n1)",
+  "light.n2": "Cladding refractive index (n2)",
+  "light.critical": "Critical angle θc",
+  "light.incidence": "Angle of incidence on cladding",
+  "light.na": "Numerical aperture NA",
+  "light.accept": "Acceptance angle (from air)",
+  "light.n.notice": "Refractive indices are illustrative; the real difference is much smaller.",
+  "light.ir.note": "The 1310 and 1550 nm wavelengths are invisible infrared, so the light color in the drawing is symbolic."
 }

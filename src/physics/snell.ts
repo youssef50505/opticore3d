@@ -94,3 +94,12 @@ export function traceRay(
   points.push({ x: length, y: y + (y > 0 ? -1 : 1) * slope * remaining });
   return { guided: true, incidenceDeg, criticalDeg, points, reason: 'guided' };
 }
+
+/**
+ * Light enters the fiber end from air at `entryDeg` (measured from the fiber axis).
+ * It bends toward the axis (Snell): n0 * sin(entry) = n1 * sin(axisAngle). Returns the angle inside the core.
+ */
+export function entryToAxisAngle(entryDeg: number, n1: number, n0 = 1): number {
+  const s = (n0 * Math.sin(toRad(entryDeg))) / n1;
+  return toDeg(Math.asin(Math.min(1, Math.max(-1, s))));
+}

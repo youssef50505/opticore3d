@@ -1,0 +1,11 @@
+[
+  { "id": "hengtong-report", "title": { "ar": "تقرير زيارة مصنع Hengtong Egypt (26 نوفمبر 2026)، إعداد مي", "en": "Hengtong Egypt factory visit report (26 Nov 2026), by Mai" } },
+  { "id": "corning-os2", "title": { "ar": "ورقة بيانات Corning OS2 (مثال لأبعاد ليفة وحيدة النمط)", "en": "Corning OS2 datasheet (example single-mode fiber dimensions)" }, "url": "https://ecatalog.corning.com/optical-communications/AU/en/Products/Fiber-Optic-Cables/Loose-Tube/MiniXtend%C2%AE-Cable%2C-LT%2C-A-DQ%28ZN%292Y/p/012ZM4-T3122A20" },
+  { "id": "itu-g652", "title": { "ar": "ITU-T G.652: ليفة ضوئية وحيدة النمط", "en": "ITU-T G.652: single-mode optical fiber" }, "url": "https://www.itu.int/ITU-T/recommendations/rec.aspx?id=13076&lang=en" },
+  { "id": "tia-598", "title": { "ar": "TIA-598: ترميز ألوان الألياف (كما ورد في مواصفة Colorado DOT)", "en": "TIA-598: fiber color coding (as cited in the Colorado DOT specification)" }, "url": "https://codot.gov/safety/traffic-safety/assets/special-provisions/region-1/revision-of-section-614-fiber-optic-cable-single-mode" },
+  { "id": "nj-dot", "title": { "ar": "مواصفة كابل ألياف (NJ DOT)", "en": "Fiber cable specification (NJ DOT)" }, "url": "https://dot.nj.gov/transportation/eng/elec/ITS/itsenglishjuly2001/pdf/foc.pdf" },
+  { "id": "general-knowledge", "title": { "ar": "معرفة عامة: يجب مراجعتها مع شرح مهندسي المصنع", "en": "General knowledge: to be checked with the factory engineers' explanation" } },
+  { "id": "illustrative", "title": { "ar": "قيمة توضيحية: تُستبدل بورقة بيانات المصنع", "en": "Illustrative value: replace with the manufacturer datasheet" } },
+  { "id": "three-js", "title": { "ar": "three.js (ترخيص MIT)", "en": "three.js (MIT license)" }, "url": "https://threejs.org" },
+  { "id": "draco", "title": { "ar": "Google Draco (ترخيص Apache-2.0)", "en": "Google Draco (Apache-2.0 license)" }, "url": "https://github.com/google/draco" }
+]

@@ -2,6 +2,7 @@ import './styles/main.css';
 import { applyLang, loadLang, t, type Lang } from './ui/i18n';
 import { applyTheme, loadTheme, type Theme } from './ui/theme';
 import { mountExplorer } from './ui/explorer';
+import { mountLight } from './ui/lightDemo';
 
 // The 7 screens from PROJECT-PACK §3.9. Content comes later (one feature per task).
 const SCREENS = ['explorer', 'light', 'calculator', 'colors', 'cables', 'quiz', 'references'] as const;
@@ -10,6 +11,7 @@ type Screen = (typeof SCREENS)[number];
 let lang: Lang = loadLang();
 let theme: Theme = loadTheme();
 let screen: Screen = 'explorer';
+let cleanup: (() => void) | null = null; // stops animations of the screen we are leaving
 
 function render(): void {
   applyLang(lang);
@@ -35,8 +37,12 @@ function render(): void {
     </div>`;
 
   const main = document.querySelector<HTMLElement>('#main')!;
+  cleanup?.();
+  cleanup = null;
   if (screen === 'explorer') {
     mountExplorer(main, lang);
+  } else if (screen === 'light') {
+    cleanup = mountLight(main, lang);
   } else {
     main.innerHTML = `<h2>${t(lang, 'nav.' + screen)}</h2><p class="placeholder">${t(lang, 'placeholder.soon')}</p>`;
   }
