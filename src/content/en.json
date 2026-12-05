@@ -1,0 +1,16 @@
+{
+  "app.title": "OptiCore 3D",
+  "app.subtitle": "Optical Fiber & Cable Explorer",
+  "nav.explorer": "Explorer",
+  "nav.light": "Light",
+  "nav.calculator": "Calculator",
+  "nav.colors": "Colors",
+  "nav.cables": "Cables",
+  "nav.quiz": "Quiz",
+  "nav.references": "References",
+  "nav.label": "Main navigation",
+  "toggle.language": "العربية",
+  "toggle.language.label": "Switch language to Arabic",
+  "toggle.theme.label": "Toggle light/dark mode",
+  "placeholder.soon": "Under construction"
+}

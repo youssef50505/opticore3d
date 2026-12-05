@@ -1,0 +1,16 @@
+{
+  "app.title": "OptiCore 3D",
+  "app.subtitle": "مستكشف الألياف والكابلات الضوئية",
+  "nav.explorer": "المستكشف",
+  "nav.light": "الضوء",
+  "nav.calculator": "الحاسبة",
+  "nav.colors": "الألوان",
+  "nav.cables": "الكابلات",
+  "nav.quiz": "اختبر نفسك",
+  "nav.references": "المراجع",
+  "nav.label": "التنقل الرئيسي",
+  "toggle.language": "English",
+  "toggle.language.label": "تبديل اللغة إلى الإنجليزية",
+  "toggle.theme.label": "تبديل الوضع الفاتح/الليلي",
+  "placeholder.soon": "قيد البناء"
+}
