@@ -1,0 +1,5 @@
+- Arabic text first, English term in parentheses on first mention per screen.
+- Use logical CSS properties (margin-inline-start, etc.) so RTL/LTR both work.
+- WCAG 2.2 AA: contrast, focus visibility, keyboard access to every layer, aria-labels in both languages.
+- Every layer is reachable from the 3D view AND from a button list. Never rely on 3D picking alone.
+- Show the label "sizes and refractive-index differences are exaggerated" wherever visuals are not to scale.

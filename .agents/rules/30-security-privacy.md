@@ -1,0 +1,3 @@
+- No secrets in the repo. No telemetry. Add a strict Content-Security-Policy meta/header.
+- Do not run destructive shell commands (rm -rf outside build dirs, git push --force) without asking.
+- Check the license of any asset or library before adding it; record it in src/content/references.json.
