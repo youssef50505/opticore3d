@@ -13,6 +13,7 @@
   "toggle.language.label": "Switch language to Arabic",
   "toggle.theme.label": "Toggle light/dark mode",
   "placeholder.soon": "Under construction",
+  "screen.load.failed": "This screen could not be loaded. Reload the page.",
   "notice.exaggerated": "Sizes and refractive-index differences are exaggerated for clarity.",
   "explorer.mode": "Model type",
   "explorer.mode.cable": "Full cable",

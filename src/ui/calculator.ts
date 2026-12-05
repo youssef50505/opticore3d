@@ -18,7 +18,7 @@ export function mountCalculator(container: HTMLElement, lang: Lang): void {
     <section class="calc">
       <h2>${L.title}</h2>
       <p class="muted">${L.intro}</p>
-      <form class="form" id="calc-form" onsubmit="return false">
+      <form class="form" id="calc-form" novalidate>
         ${num('length', L.length, 10, '0.1')}
         <label class="field">${L.wavelength}
           <select id="wl"><option value="1310">1310</option><option value="1550">1550</option></select>
@@ -53,6 +53,7 @@ export function mountCalculator(container: HTMLElement, lang: Lang): void {
     const splitterKey = Number($<HTMLSelectElement>('splitter').value);
     const inputs = [val('length'), val('splices'), val('connectors'), val('tx'), val('rx'), val('spliceLoss'), val('connLoss')];
     const bad = inputs.some((v) => !Number.isFinite(v)) || val('length') < 0 || val('splices') < 0 || val('connectors') < 0 ||
+      !Number.isInteger(val('splices')) || !Number.isInteger(val('connectors')) ||
       val('spliceLoss') < 0 || val('connLoss') < 0 || $<HTMLInputElement>('length').value === '';
     const out = $('result');
     if (bad) { out.innerHTML = `<p>${L.invalid}</p>`; return; }
@@ -68,7 +69,7 @@ export function mountCalculator(container: HTMLElement, lang: Lang): void {
       txPowerDbm: val('tx'),
       rxSensitivityDbm: val('rx'),
     });
-    const row = (k: string, v: string) => `<tr><th scope="row">${L[k]}</th><td><bdi dir="ltr">${v}</bdi></td></tr>`;
+    const row = (k: string, v: string) => `<tr${k === 'total' ? ' class="total"' : ''}><th scope="row">${L[k]}</th><td><bdi dir="ltr">${v}</bdi></td></tr>`;
     out.innerHTML = `
       <table class="results"><tbody>
         ${row('fiber', `${fmt(r.fiberLossDb)} dB`)}

@@ -11,6 +11,7 @@ const easeInOutCubic = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2
 export interface SceneEvents {
   onSelect?: (layerId: string | null) => void;
   onContextLost?: () => void;
+  onContextRestored?: () => void;
   onQuality?: (tier: Tier) => void;
 }
 
@@ -266,7 +267,10 @@ export class OptiCoreScene {
   };
 
   private onLost = (e: Event): void => { e.preventDefault(); cancelAnimationFrame(this.raf); this.events.onContextLost?.(); };
-  private onRestored = (): void => { this.raf = requestAnimationFrame(this.tick); };
+  private onRestored = (): void => {
+    this.raf = requestAnimationFrame(this.tick);
+    this.events.onContextRestored?.();
+  };
 
   private tick = (now: number): void => {
     if (this.disposed) return;

@@ -146,7 +146,7 @@
       "about": "حول المشروع",
       "aboutText": "OptiCore 3D موقع تعليمي تفاعلي عن الألياف والكابلات الضوئية، مبني على زيارة مصنع Hengtong Egypt في 26 نوفمبر 2026. المحتوى العلمي من تأليف مي، والمرشد التقني يوسف.",
       "privacy": "لا يجمع الموقع أي بيانات: لا تتبع ولا ملفات تعريف ارتباط. يُحفظ اختيار اللغة والوضع في متصفحك فقط.",
-      "assets": "المجسم ثلاثي الأبعاد مبني برمجيًا بلا أصول خارجية. المكتبات: three.js (MIT) وفك ضغط Draco (Apache-2.0).",
+      "assets": "نموذج الكابل صُمّم في Blender وصُدّر بصيغة GLB، ونموذج الليفة الفردية يُبنى في Three.js. ملف فك ضغط Draco مضمّن محليًا. المكتبات: three.js (MIT) وGoogle Draco (Apache-2.0).",
       "open": "فتح الرابط"
     },
     "en": {
@@ -157,7 +157,7 @@
       "about": "About",
       "aboutText": "OptiCore 3D is an interactive educational site about optical fiber and cable, based on the Hengtong Egypt factory visit on 26 Nov 2026. Scientific content by Mai; technical mentor Youssef.",
       "privacy": "The site collects no data: no tracking and no cookies. Your language and theme choice stay in your browser only.",
-      "assets": "The 3D model is built in code with no external assets. Libraries: three.js (MIT) and the Draco decoder (Apache-2.0).",
+      "assets": "The cable model was authored in Blender and exported as GLB; the single-fiber model is built in Three.js. The Draco decoder is bundled locally. Libraries: three.js (MIT) and Google Draco (Apache-2.0).",
       "open": "Open link"
     }
   }

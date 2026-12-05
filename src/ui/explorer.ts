@@ -1,6 +1,7 @@
 import { OptiCoreScene } from '../scene/sceneRoot';
 import { layerById, layersFor, type LayerInfo, type Mode } from '../config/layers';
 import { t, type Lang } from './i18n';
+import { esc } from './dom';
 
 // The canvas and the 3D scene live for the whole session. When the page chrome is re-drawn
 // (language or theme change) we only move the same canvas into the new DOM: no reload, no leak.
@@ -25,13 +26,14 @@ async function ensureScene(): Promise<void> {
     scene = new OptiCoreScene(canvas, {
       onSelect: (id) => { selected = id; renderPanel(); },
       onContextLost: () => { status = 'failed'; renderPanel(); },
+      onContextRestored: () => { status = 'ready'; renderPanel(); },
     });
     await scene.init();
     scene.setMode(mode);
     status = 'ready';
   } catch (err) {
     console.error('3D viewer failed:', err);
-    status = 'failed'; // the 2D SVG fallback is added in the polish stage
+    status = 'failed';
   }
   renderPanel();
 }
@@ -50,13 +52,55 @@ function infoCard(layer: LayerInfo | undefined): string {
     <p class="muted src">${t(lang, 'explorer.sources')}: <bdi dir="ltr">${layer.sources.join(', ')}</bdi></p>`;
 }
 
+function fallbackDiagram(): string {
+  const part = (id: string, shape: string) => {
+    const layer = layerById(id)!;
+    const active = selected === id;
+    return `<g class="fallback-part${active ? ' is-selected' : ''}" fill="${layer.color}" data-layer="${id}" role="button" tabindex="0" aria-label="${esc(layer.name[lang])}" aria-pressed="${active}">${shape}</g>`;
+  };
+
+  const svg = mode === 'fiber'
+    ? `${part('coating', '<circle cx="160" cy="130" r="104" />')}
+       ${part('cladding', '<circle cx="160" cy="130" r="78" />')}
+       ${part('core', '<circle cx="160" cy="130" r="38" />')}`
+    : `${part('sheath', '<circle cx="160" cy="130" r="112" />')}
+       ${part('aramid', '<circle cx="160" cy="130" r="94" />')}
+       ${part('waterblock', '<circle cx="160" cy="130" r="76" />')}
+       ${part('buffertube', [0, 1, 2, 3, 4, 5].map((i) => {
+         const angle = i * Math.PI / 3 - Math.PI / 2;
+         const x = 160 + Math.cos(angle) * 43;
+         const y = 130 + Math.sin(angle) * 43;
+         return `<circle cx="${x}" cy="${y}" r="21" />`;
+       }).join(''))}
+       ${part('fiber', [0, 1, 2, 3, 4, 5].map((i) => {
+         const angle = i * Math.PI / 3 - Math.PI / 2;
+         const x = 160 + Math.cos(angle) * 43;
+         const y = 130 + Math.sin(angle) * 43;
+         return `<circle cx="${x}" cy="${y}" r="7" />`;
+       }).join(''))}
+       ${part('frp', '<circle cx="160" cy="130" r="15" />')}`;
+
+  return `<svg class="fallback-svg" viewBox="0 0 320 260" role="group" aria-label="${esc(t(lang, 'explorer.alt'))}">${svg}</svg>`;
+}
+
 function renderPanel(): void {
   if (!host) return;
+  const stage = host.querySelector<HTMLElement>('#stage');
   const dyn = host.querySelector<HTMLElement>('#panel-dynamic');
   const msg = host.querySelector<HTMLElement>('#stage-msg');
   if (msg) {
     msg.hidden = status === 'ready';
+    msg.classList.toggle('fallback-message', status === 'failed');
     msg.textContent = status === 'failed' ? t(lang, 'explorer.failed') : t(lang, 'explorer.loading');
+  }
+  if (status === 'failed' && stage) {
+    canvas.hidden = true;
+    const existing = stage.querySelector('.fallback-svg');
+    if (existing) existing.outerHTML = fallbackDiagram();
+    else stage.insertAdjacentHTML('beforeend', fallbackDiagram());
+  } else {
+    canvas.hidden = false;
+    stage?.querySelector('.fallback-svg')?.remove();
   }
   if (!dyn) return;
   const layers = layersFor(mode);
@@ -84,12 +128,15 @@ function renderPanel(): void {
       explode = 0;
       const slider = host?.querySelector<HTMLInputElement>('#explode');
       if (slider) slider.value = '0';
-      scene?.setMode(mode);
+      if (status === 'ready') scene?.setMode(mode);
       renderPanel();
     }),
   );
   dyn.querySelectorAll<HTMLButtonElement>('[data-layer]').forEach((b) =>
-    b.addEventListener('click', () => scene?.selectLayer(b.dataset.layer!)),
+    b.addEventListener('click', () => {
+      if (status === 'ready') scene?.selectLayer(b.dataset.layer!);
+      else { selected = selected === b.dataset.layer ? null : b.dataset.layer!; renderPanel(); }
+    }),
   );
 }
 
@@ -114,6 +161,21 @@ export function mountExplorer(container: HTMLElement, language: Lang): void {
   const stage = container.querySelector<HTMLElement>('#stage')!;
   stage.prepend(canvas);
   canvas.setAttribute('aria-label', t(lang, 'explorer.alt'));
+  stage.addEventListener('click', (event) => {
+    if (status !== 'failed') return;
+    const target = (event.target as Element).closest<SVGGElement>('.fallback-part');
+    if (!target) return;
+    selected = selected === target.dataset.layer ? null : target.dataset.layer!;
+    renderPanel();
+  });
+  stage.addEventListener('keydown', (event) => {
+    if (status !== 'failed' || (event.key !== 'Enter' && event.key !== ' ')) return;
+    const target = (event.target as Element).closest<SVGGElement>('.fallback-part');
+    if (!target) return;
+    event.preventDefault();
+    selected = selected === target.dataset.layer ? null : target.dataset.layer!;
+    renderPanel();
+  });
 
   container.querySelector<HTMLInputElement>('#explode')!.addEventListener('input', (e) => {
     explode = Number((e.target as HTMLInputElement).value) / 100;

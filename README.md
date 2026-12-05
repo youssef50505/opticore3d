@@ -13,5 +13,10 @@ Stack: Vite + TypeScript + Three.js (WebGL), pinned exact versions. Full spec: [
 | `npm test` | Vitest unit tests (physics) |
 | `npm run e2e` | Playwright end-to-end tests |
 
+## Deploy to Vercel
+Import the repository in Vercel, or run `npx vercel` to create a preview and `npx vercel --prod` for production after signing in. The Vite build outputs to `dist/`; `vercel.json` configures security headers and cache lifetimes.
+
 ## Status
-Stage 1 (scaffold): app shell with AR/EN (RTL/LTR), light/dark theme, 7-screen navigation, CSP, offline service worker.
+The seven screens are active: the Blender-authored cable model and procedural fiber explorer, interactive SVG fallback, light-ray demo, power-budget calculator, fiber color locator, cable gallery, quiz, and references. The UI supports Arabic (RTL) and English (LTR), light/dark themes, and offline caching.
+
+Cable-family and manufacturing descriptions remain draft content for Mai to verify against the factory visit and cited sources before presentation.

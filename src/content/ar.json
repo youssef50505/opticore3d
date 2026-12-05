@@ -13,6 +13,7 @@
   "toggle.language.label": "تبديل اللغة إلى الإنجليزية",
   "toggle.theme.label": "تبديل الوضع الفاتح/الليلي",
   "placeholder.soon": "قيد البناء",
+  "screen.load.failed": "تعذّر تحميل هذه الشاشة. أعد تحميل الصفحة.",
   "notice.exaggerated": "الأحجام وفروق معامل الانكسار مبالغ فيها للتوضيح.",
   "explorer.mode": "نوع المجسم",
   "explorer.mode.cable": "الكابل الكامل (Cable)",
