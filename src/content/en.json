@@ -12,5 +12,19 @@
   "toggle.language": "العربية",
   "toggle.language.label": "Switch language to Arabic",
   "toggle.theme.label": "Toggle light/dark mode",
-  "placeholder.soon": "Under construction"
+  "placeholder.soon": "Under construction",
+  "notice.exaggerated": "Sizes and refractive-index differences are exaggerated for clarity.",
+  "explorer.mode": "Model type",
+  "explorer.mode.cable": "Full cable",
+  "explorer.mode.fiber": "Single fiber",
+  "explorer.layers": "Model layers",
+  "explorer.pick": "Tap a layer in the model or the list to see what it does.",
+  "explorer.explode": "Exploded view",
+  "explorer.hint": "Drag to rotate, pinch to zoom, double-tap to reset.",
+  "explorer.loading": "Loading the model…",
+  "explorer.failed": "The 3D view is not available on this device.",
+  "explorer.alt": "Interactive 3D model of an optical cable. Every layer can be chosen from the list.",
+  "explorer.sources": "Sources",
+  "spec.diameter_um": "Diameter",
+  "spec.mfd_um": "Mode field diameter (MFD)"
 }

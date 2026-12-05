@@ -47,3 +47,19 @@ export const SPLITTER_LOSS_DB: Record<number, Sourced<number>> = {
   16: { value: 14, source: 'illustrative', illustrative: true },
   32: { value: 17, source: 'illustrative', illustrative: true },
 };
+
+/** Scene layout numbers (display only, no physics). Cable scene: 1 unit = 1 mm. */
+export const EXPLODE = {
+  /** Shift along the cable axis at explode = 1, per layer (mm). Outer layers slide out first-to-last. */
+  cable: { sheath: 160, aramid: 110, waterblock: 60, buffertube: 0, fiber: -60, frp: -120 } as Record<string, number>,
+  /** Inner layers start moving first (rank 0 = first). */
+  cableRank: { frp: 0, fiber: 1, buffertube: 2, waterblock: 3, aramid: 4, sheath: 5 } as Record<string, number>,
+  /** Fiber scene units: shift of each layer at explode = 1. */
+  fiber: { core: 0, cladding: 9, coating: 18 } as Record<string, number>,
+  fiberRank: { core: 0, cladding: 1, coating: 2 } as Record<string, number>,
+  /** Delay between layers, as a fraction of the slider (PROJECT-PACK §4.8: 8%). */
+  stagger: 0.08,
+};
+
+/** Fiber model (display ratio 1:3:5 from FIBER_DISPLAY_RATIO). Length in display units. */
+export const FIBER_MODEL = { length: 24 };

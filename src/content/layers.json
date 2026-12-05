@@ -1,0 +1,89 @@
+[
+  {
+    "id": "core", "kind": "fiber",
+    "name": { "ar": "القلب", "en": "Core" },
+    "function": {
+      "ar": "الجزء الزجاجي الذي يسير فيه الضوء.",
+      "en": "The glass centre where the light travels."
+    },
+    "color": "#FFC233",
+    "specs": [{ "key": "diameter_um", "ref": "coreDiameterUm" }, { "key": "mfd_um", "ref": "modeFieldDiameterUm" }],
+    "sources": ["corning-os2", "itu-g652"]
+  },
+  {
+    "id": "cladding", "kind": "fiber",
+    "name": { "ar": "الغلاف الزجاجي", "en": "Cladding" },
+    "function": {
+      "ar": "معامل انكساره أقل من القلب، فيحبس الضوء داخل القلب بالانعكاس الكلي الداخلي.",
+      "en": "Has a lower refractive index than the core, so light stays inside by total internal reflection."
+    },
+    "color": "#7EC8E3",
+    "specs": [{ "key": "diameter_um", "ref": "claddingDiameterUm" }],
+    "sources": ["corning-os2", "itu-g652"]
+  },
+  {
+    "id": "coating", "kind": "fiber",
+    "name": { "ar": "الطلاء", "en": "Coating" },
+    "function": {
+      "ar": "طبقة بوليمر تحمي الزجاج من الخدش والرطوبة.",
+      "en": "A polymer layer that protects the glass from scratches and moisture."
+    },
+    "color": "#E8863A",
+    "specs": [{ "key": "diameter_um", "ref": "coatingDiameterUm" }],
+    "sources": ["corning-os2"]
+  },
+  {
+    "id": "sheath", "kind": "cable",
+    "name": { "ar": "الغلاف الخارجي", "en": "Outer sheath" },
+    "function": {
+      "ar": "يحمي الكابل من الرطوبة والاحتكاك والصدمات.",
+      "en": "Protects the cable from moisture, abrasion and impact."
+    },
+    "color": "#4A5560", "specs": [], "sources": ["hengtong-report"]
+  },
+  {
+    "id": "aramid", "kind": "cable",
+    "name": { "ar": "خيوط الأراميد", "en": "Aramid yarn" },
+    "function": {
+      "ar": "تتحمل قوة الشد أثناء السحب والتركيب فلا تتأذى الألياف.",
+      "en": "Carries the pulling force during installation so the fibers are not stressed."
+    },
+    "color": "#E6C34A", "specs": [], "sources": ["hengtong-report"]
+  },
+  {
+    "id": "waterblock", "kind": "cable",
+    "name": { "ar": "مادة منع المياه", "en": "Water-blocking layer" },
+    "function": {
+      "ar": "تمنع انتشار الماء داخل الكابل إذا تضرر الغلاف.",
+      "en": "Stops water from travelling along the cable if the sheath is damaged."
+    },
+    "color": "#7FD1E8", "specs": [], "sources": ["hengtong-report"]
+  },
+  {
+    "id": "buffertube", "kind": "cable",
+    "name": { "ar": "أنبوبة الألياف (PBT)", "en": "Buffer tube" },
+    "function": {
+      "ar": "تحمي مجموعة من الألياف، ولكل أنبوبة لون للتعريف حسب TIA-598.",
+      "en": "Protects a bundle of fibers; each tube has an identification color (TIA-598)."
+    },
+    "color": "#0072CE", "specs": [], "sources": ["hengtong-report", "tia-598"]
+  },
+  {
+    "id": "fiber", "kind": "cable",
+    "name": { "ar": "الليفة الملونة", "en": "Coloured fiber" },
+    "function": {
+      "ar": "تحمل الإشارة الضوئية، ولكل ليفة لون يميزها داخل الأنبوبة.",
+      "en": "Carries the light signal; each fiber has its own color inside the tube."
+    },
+    "color": "#F58220", "specs": [], "sources": ["hengtong-report", "tia-598"]
+  },
+  {
+    "id": "frp", "kind": "cable",
+    "name": { "ar": "العنصر المركزي FRP", "en": "FRP central member" },
+    "function": {
+      "ar": "عمود صلب في المنتصف يقوّي الكابل ويقاوم الشد.",
+      "en": "A rigid rod in the centre that strengthens the cable and resists tension."
+    },
+    "color": "#B7BCC3", "specs": [], "sources": ["hengtong-report"]
+  }
+]

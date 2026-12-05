@@ -1,6 +1,7 @@
 import './styles/main.css';
 import { applyLang, loadLang, t, type Lang } from './ui/i18n';
 import { applyTheme, loadTheme, type Theme } from './ui/theme';
+import { mountExplorer } from './ui/explorer';
 
 // The 7 screens from PROJECT-PACK §3.9. Content comes later (one feature per task).
 const SCREENS = ['explorer', 'light', 'calculator', 'colors', 'cables', 'quiz', 'references'] as const;
@@ -30,8 +31,15 @@ function render(): void {
         </div>
       </header>
       <nav class="nav" aria-label="${t(lang, 'nav.label')}">${links}</nav>
-      <main id="main"><h2>${t(lang, 'nav.' + screen)}</h2><p class="placeholder">${t(lang, 'placeholder.soon')}</p></main>
+      <main id="main"></main>
     </div>`;
+
+  const main = document.querySelector<HTMLElement>('#main')!;
+  if (screen === 'explorer') {
+    mountExplorer(main, lang);
+  } else {
+    main.innerHTML = `<h2>${t(lang, 'nav.' + screen)}</h2><p class="placeholder">${t(lang, 'placeholder.soon')}</p>`;
+  }
 
   document.querySelector('#lang')!.addEventListener('click', () => { lang = lang === 'ar' ? 'en' : 'ar'; render(); });
   document.querySelector('#theme')!.addEventListener('click', () => { theme = theme === 'dark' ? 'light' : 'dark'; render(); });

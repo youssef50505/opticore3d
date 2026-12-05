@@ -12,5 +12,19 @@
   "toggle.language": "English",
   "toggle.language.label": "تبديل اللغة إلى الإنجليزية",
   "toggle.theme.label": "تبديل الوضع الفاتح/الليلي",
-  "placeholder.soon": "قيد البناء"
+  "placeholder.soon": "قيد البناء",
+  "notice.exaggerated": "الأحجام وفروق معامل الانكسار مبالغ فيها للتوضيح.",
+  "explorer.mode": "نوع المجسم",
+  "explorer.mode.cable": "الكابل الكامل (Cable)",
+  "explorer.mode.fiber": "ليفة واحدة (Fiber)",
+  "explorer.layers": "طبقات المجسم",
+  "explorer.pick": "اضغط على طبقة في المجسم أو في القائمة لتعرف وظيفتها.",
+  "explorer.explode": "فك الطبقات (Exploded view)",
+  "explorer.hint": "اسحب للتدوير، واقرص للتقريب، وانقر مرتين لإعادة الضبط.",
+  "explorer.loading": "جارٍ تحميل المجسم…",
+  "explorer.failed": "تعذّر عرض المجسم ثلاثي الأبعاد على هذا الجهاز.",
+  "explorer.alt": "مجسم ثلاثي الأبعاد تفاعلي للكابل الضوئي. يمكن اختيار كل طبقة من القائمة.",
+  "explorer.sources": "المصادر",
+  "spec.diameter_um": "القطر",
+  "spec.mfd_um": "قطر المجال (MFD)"
 }
