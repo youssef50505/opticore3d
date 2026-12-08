@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "description": "Interactive 3D web app for exploring optical fiber and cable structure (AR/EN)",
+  "author": "Youssef Hassan (https://github.com/youssef50505)",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

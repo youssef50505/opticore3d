@@ -30,3 +30,7 @@ Import the repository in Vercel, or run `npx vercel` to create a preview and `np
 The seven screens are active: the Blender-authored cable model and procedural fiber explorer, interactive SVG fallback, light-ray demo, power-budget calculator, fiber color locator, cable gallery, quiz, and references. The UI supports Arabic (RTL) and English (LTR), light/dark themes, and offline caching.
 
 Cable-family and manufacturing descriptions remain draft content for Mai to verify against the factory visit and cited sources before presentation.
+
+## License
+
+MIT, (c) 2026 Youssef Hassan. See [LICENSE](LICENSE).
