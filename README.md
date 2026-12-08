@@ -4,6 +4,16 @@ Interactive 3D web app for exploring optical fiber and cable structure (AR/EN).
 
 Stack: Vite + TypeScript + Three.js (WebGL), pinned exact versions. Full spec: [docs/PROJECT-PACK.md](docs/PROJECT-PACK.md).
 
+## Screenshots
+
+The 3D cable explorer, with the layer list, the exploded view control and the model rendered live:
+
+![The 3D cable explorer](docs/screenshots/explorer.png)
+
+The signal loss and power budget calculator, showing the verdict for the current link:
+
+![The power budget calculator](docs/screenshots/calculator.png)
+
 ## Commands
 | Command | What it does |
 |---|---|
